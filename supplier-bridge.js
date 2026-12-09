@@ -53,7 +53,7 @@
   /* 2026-12-08: Willy approved publishing Novverk's 16 EU-printed Printify products with the store's own design, INCLUDING the mugs. Printify is on, but only for the ids in PRINTIFY_ALLOW. */
   const SOURCE_ORDER = ["cj", "printify"];
   /* Explicit allow-list (08.12): EU print location only (Germany / Czech Republic). Any other Printify item (e.g. unpriced rows) stays invisible. */
-  const PRINTIFY_ALLOW = new Set(["pfy-tech-mug-std", "pfy-tech-mug-eu", "pfy-tech-tote", "pfy-tech-poster-art", "pfy-tech-poster-type", "pfy-tech-journal", "pfy-tech-sticker", "pfy-tech-mousepad", "pfy-tech-tee-black-s", "pfy-tech-tee-black-m", "pfy-tech-tee-black-l", "pfy-tech-tee-black-xl", "pfy-tech-hoodie-black-s", "pfy-tech-hoodie-black-m", "pfy-tech-hoodie-black-l", "pfy-tech-hoodie-black-xl"]);
+  const PRINTIFY_ALLOW = new Set(["pfy-suv-novverk-alpaca-alce-1016", "pfy-suv-novverk-alpaca-alce-145-s", "pfy-suv-novverk-alpaca-alce-145-m", "pfy-suv-novverk-alpaca-alce-145-l", "pfy-suv-novverk-alpaca-alce-145-xl", "pfy-suv-novverk-alpaca-alce-441", "pfy-suv-novverk-alpaca-alce-442", "pfy-suv-novverk-alpaca-alce-443", "pfy-suv-novverk-alpaca-alce-475", "pfy-suv-novverk-alpaca-alce-476", "pfy-suv-novverk-alpaca-alce-731", "pfy-suv-novverk-alpaca-alce-77-s", "pfy-suv-novverk-alpaca-alce-77-m", "pfy-suv-novverk-alpaca-alce-77-l", "pfy-suv-novverk-alpaca-alce-77-xl", "pfy-suv-novverk-banderas-escandinavas-1016", "pfy-suv-novverk-banderas-escandinavas-145-s", "pfy-suv-novverk-banderas-escandinavas-145-m", "pfy-suv-novverk-banderas-escandinavas-145-l", "pfy-suv-novverk-banderas-escandinavas-145-xl", "pfy-suv-novverk-banderas-escandinavas-441", "pfy-suv-novverk-banderas-escandinavas-442", "pfy-suv-novverk-banderas-escandinavas-443", "pfy-suv-novverk-banderas-escandinavas-475", "pfy-suv-novverk-banderas-escandinavas-476", "pfy-suv-novverk-banderas-escandinavas-731", "pfy-suv-novverk-banderas-escandinavas-77-s", "pfy-suv-novverk-banderas-escandinavas-77-m", "pfy-suv-novverk-banderas-escandinavas-77-l", "pfy-suv-novverk-banderas-escandinavas-77-xl", "pfy-suv-novverk-navidad-1016", "pfy-suv-novverk-navidad-145-s", "pfy-suv-novverk-navidad-145-m", "pfy-suv-novverk-navidad-145-l", "pfy-suv-novverk-navidad-145-xl", "pfy-suv-novverk-navidad-441", "pfy-suv-novverk-navidad-442", "pfy-suv-novverk-navidad-443", "pfy-suv-novverk-navidad-475", "pfy-suv-novverk-navidad-476", "pfy-suv-novverk-navidad-731", "pfy-suv-novverk-navidad-77-s", "pfy-suv-novverk-navidad-77-m", "pfy-suv-novverk-navidad-77-l", "pfy-suv-novverk-navidad-77-xl", "pfy-suv-novverk-troll-1016", "pfy-suv-novverk-troll-145-s", "pfy-suv-novverk-troll-145-m", "pfy-suv-novverk-troll-145-l", "pfy-suv-novverk-troll-145-xl", "pfy-suv-novverk-troll-441", "pfy-suv-novverk-troll-442", "pfy-suv-novverk-troll-443", "pfy-suv-novverk-troll-475", "pfy-suv-novverk-troll-476", "pfy-suv-novverk-troll-731", "pfy-suv-novverk-troll-77-s", "pfy-suv-novverk-troll-77-m", "pfy-suv-novverk-troll-77-l", "pfy-suv-novverk-troll-77-xl", "pfy-suv-novverk-vicuna-reno-1016", "pfy-suv-novverk-vicuna-reno-145-s", "pfy-suv-novverk-vicuna-reno-145-m", "pfy-suv-novverk-vicuna-reno-145-l", "pfy-suv-novverk-vicuna-reno-145-xl", "pfy-suv-novverk-vicuna-reno-441", "pfy-suv-novverk-vicuna-reno-442", "pfy-suv-novverk-vicuna-reno-443", "pfy-suv-novverk-vicuna-reno-475", "pfy-suv-novverk-vicuna-reno-476", "pfy-suv-novverk-vicuna-reno-731", "pfy-suv-novverk-vicuna-reno-77-s", "pfy-suv-novverk-vicuna-reno-77-m", "pfy-suv-novverk-vicuna-reno-77-l", "pfy-suv-novverk-vicuna-reno-77-xl", "pfy-tech-mug-std", "pfy-tech-mug-eu", "pfy-tech-tote", "pfy-tech-poster-art", "pfy-tech-poster-type", "pfy-tech-journal", "pfy-tech-sticker", "pfy-tech-mousepad", "pfy-tech-tee-black-s", "pfy-tech-tee-black-m", "pfy-tech-tee-black-l", "pfy-tech-tee-black-xl", "pfy-tech-hoodie-black-s", "pfy-tech-hoodie-black-m", "pfy-tech-hoodie-black-l", "pfy-tech-hoodie-black-xl"]);
   const PRINTIFY_EU_ORIGINS = new Set(["Germany", "Czech Republic"]);
   function printifyAllowed(item) { return Boolean(item) && PRINTIFY_ALLOW.has(String(item.id)) && PRINTIFY_EU_ORIGINS.has(String(item.origin || "")); }
   /** Customer-facing (Norwegian) names for supplier category values. Per-store overrides: config.catMap. */
@@ -220,6 +220,7 @@
     };
     if (item.printifyProductId) out.printifyProductId = item.printifyProductId;
     if (item.printifyVariantId) out.printifyVariantId = item.printifyVariantId;
+    if (item.printifyProductId && item.size) out.size = String(item.size); /* one card per garment: size is a choice */
     if (item.printfulProductId) out.printfulProductId = item.printfulProductId;
     if (item.gelatoProductUid) out.gelatoProductUid = item.gelatoProductUid;
     if (item.printfulSyncVariantId) out.printfulSyncVariantId = String(item.printfulSyncVariantId);
@@ -300,20 +301,20 @@
     let apiItems = await loadApiProducts(ENDPOINTS[provider] + "?q=" + q, BACKGROUND_SOURCES.includes(provider) ? BACKGROUND_TIMEOUT_MS : SOURCE_TIMEOUT_MS);
     if (provider === "printify") apiItems = apiItems.filter(printifyAllowed); // only the approved EU-printed products
     if (apiItems.length) {
-      return apiItems.map((item, index) => curated({ ...item, provider }, index, category, provider)).filter(item => item.base > 0).slice(0, 50);
+      return apiItems.map((item, index) => curated({ ...item, provider }, index, category, provider)).filter(item => item.base > 0).slice(0, 400);
     }
     // Printify may still use curated selected JSON. Gelato/Printful NEVER use *-selected clones.
     if (provider === "printify") {
       const selected = (await loadJson(LOCAL_FILES.printify)).filter(printifyAllowed);
       if (selected.length) {
-        return selected.map((item, index) => curated(item, index, category, provider)).filter(item => item.base > 0).slice(0, 50);
+        return selected.map((item, index) => curated(item, index, category, provider)).filter(item => item.base > 0).slice(0, 400);
       }
       const fallback = (await loadJson(LOCAL_FILES.printifyFallback)).filter(printifyAllowed);
-      return fallback.map((item, index) => curated(item, index, category, provider)).filter(item => item.base > 0).slice(0, 50);
+      return fallback.map((item, index) => curated(item, index, category, provider)).filter(item => item.base > 0).slice(0, 400);
     }
     // Empty local fallback only (never gelato-selected / printful-selected)
     const localItems = await loadJson(LOCAL_FILES[provider]);
-    return localItems.map((item, index) => curated(item, index, category, provider)).filter(item => item.base > 0).slice(0, 50);
+    return localItems.map((item, index) => curated(item, index, category, provider)).filter(item => item.base > 0).slice(0, 400);
   }
 
   /* Cart rendering looks items up with list.find(), so find() on the storefront list also searches every
@@ -365,7 +366,7 @@
   /* Storefront rule (owner, 2026-10-02): every product that has an image is shown. */
   /* 2026-10-31 (sincert): only products with a confirmed certificate are shown. Restore with restaurar_por_sku.py. */
   const NORDIC_CERT_ONLY = true;
-  const NORDIC_CERTIFIED = new Set(["1363045794600587264", "CJLE101693101AZ", "1452615825222668288", "CJSN133067701AZ", "1645038151301337088", "CJJT172994701AZ", "2507100222231628700", "CJJT242616401AZ", "11002410588108765740", "11186452768273668294", "13525578223055726242", "13781180658643453021", "14232655638286743019", "18477715762860002185", "21056283340527231646", "23613070819989847894", "25310878194442993243", "29484817235865519671", "31456056178503076610", "32843226751265071548", "66238162800540527650", "78813005650432844542", "pfy-tech-hoodie-black-l", "pfy-tech-hoodie-black-m", "pfy-tech-hoodie-black-s", "pfy-tech-hoodie-black-xl", "pfy-tech-journal", "pfy-tech-mousepad", "pfy-tech-poster-art", "pfy-tech-poster-type", "pfy-tech-sticker", "pfy-tech-tee-black-l", "pfy-tech-tee-black-m", "pfy-tech-tee-black-s", "pfy-tech-tee-black-xl", "pfy-tech-tote", "pfy-tech-mug-std", "pfy-tech-mug-eu"]);
+  const NORDIC_CERTIFIED = new Set(["pfy-suv-novverk-alpaca-alce-1016", "pfy-suv-novverk-alpaca-alce-145-s", "pfy-suv-novverk-alpaca-alce-145-m", "pfy-suv-novverk-alpaca-alce-145-l", "pfy-suv-novverk-alpaca-alce-145-xl", "pfy-suv-novverk-alpaca-alce-441", "pfy-suv-novverk-alpaca-alce-442", "pfy-suv-novverk-alpaca-alce-443", "pfy-suv-novverk-alpaca-alce-475", "pfy-suv-novverk-alpaca-alce-476", "pfy-suv-novverk-alpaca-alce-731", "pfy-suv-novverk-alpaca-alce-77-s", "pfy-suv-novverk-alpaca-alce-77-m", "pfy-suv-novverk-alpaca-alce-77-l", "pfy-suv-novverk-alpaca-alce-77-xl", "pfy-suv-novverk-banderas-escandinavas-1016", "pfy-suv-novverk-banderas-escandinavas-145-s", "pfy-suv-novverk-banderas-escandinavas-145-m", "pfy-suv-novverk-banderas-escandinavas-145-l", "pfy-suv-novverk-banderas-escandinavas-145-xl", "pfy-suv-novverk-banderas-escandinavas-441", "pfy-suv-novverk-banderas-escandinavas-442", "pfy-suv-novverk-banderas-escandinavas-443", "pfy-suv-novverk-banderas-escandinavas-475", "pfy-suv-novverk-banderas-escandinavas-476", "pfy-suv-novverk-banderas-escandinavas-731", "pfy-suv-novverk-banderas-escandinavas-77-s", "pfy-suv-novverk-banderas-escandinavas-77-m", "pfy-suv-novverk-banderas-escandinavas-77-l", "pfy-suv-novverk-banderas-escandinavas-77-xl", "pfy-suv-novverk-navidad-1016", "pfy-suv-novverk-navidad-145-s", "pfy-suv-novverk-navidad-145-m", "pfy-suv-novverk-navidad-145-l", "pfy-suv-novverk-navidad-145-xl", "pfy-suv-novverk-navidad-441", "pfy-suv-novverk-navidad-442", "pfy-suv-novverk-navidad-443", "pfy-suv-novverk-navidad-475", "pfy-suv-novverk-navidad-476", "pfy-suv-novverk-navidad-731", "pfy-suv-novverk-navidad-77-s", "pfy-suv-novverk-navidad-77-m", "pfy-suv-novverk-navidad-77-l", "pfy-suv-novverk-navidad-77-xl", "pfy-suv-novverk-troll-1016", "pfy-suv-novverk-troll-145-s", "pfy-suv-novverk-troll-145-m", "pfy-suv-novverk-troll-145-l", "pfy-suv-novverk-troll-145-xl", "pfy-suv-novverk-troll-441", "pfy-suv-novverk-troll-442", "pfy-suv-novverk-troll-443", "pfy-suv-novverk-troll-475", "pfy-suv-novverk-troll-476", "pfy-suv-novverk-troll-731", "pfy-suv-novverk-troll-77-s", "pfy-suv-novverk-troll-77-m", "pfy-suv-novverk-troll-77-l", "pfy-suv-novverk-troll-77-xl", "pfy-suv-novverk-vicuna-reno-1016", "pfy-suv-novverk-vicuna-reno-145-s", "pfy-suv-novverk-vicuna-reno-145-m", "pfy-suv-novverk-vicuna-reno-145-l", "pfy-suv-novverk-vicuna-reno-145-xl", "pfy-suv-novverk-vicuna-reno-441", "pfy-suv-novverk-vicuna-reno-442", "pfy-suv-novverk-vicuna-reno-443", "pfy-suv-novverk-vicuna-reno-475", "pfy-suv-novverk-vicuna-reno-476", "pfy-suv-novverk-vicuna-reno-731", "pfy-suv-novverk-vicuna-reno-77-s", "pfy-suv-novverk-vicuna-reno-77-m", "pfy-suv-novverk-vicuna-reno-77-l", "pfy-suv-novverk-vicuna-reno-77-xl", "1363045794600587264", "CJLE101693101AZ", "1452615825222668288", "CJSN133067701AZ", "1645038151301337088", "CJJT172994701AZ", "2507100222231628700", "CJJT242616401AZ", "11002410588108765740", "11186452768273668294", "13525578223055726242", "13781180658643453021", "14232655638286743019", "18477715762860002185", "21056283340527231646", "23613070819989847894", "25310878194442993243", "29484817235865519671", "31456056178503076610", "32843226751265071548", "66238162800540527650", "78813005650432844542", "pfy-tech-hoodie-black-l", "pfy-tech-hoodie-black-m", "pfy-tech-hoodie-black-s", "pfy-tech-hoodie-black-xl", "pfy-tech-journal", "pfy-tech-mousepad", "pfy-tech-poster-art", "pfy-tech-poster-type", "pfy-tech-sticker", "pfy-tech-tee-black-l", "pfy-tech-tee-black-m", "pfy-tech-tee-black-s", "pfy-tech-tee-black-xl", "pfy-tech-tote", "pfy-tech-mug-std", "pfy-tech-mug-eu"]);
   function certified(item) { return !NORDIC_CERT_ONLY || [item.externalId, item.cjPid, item.id, item.sku].some(v => v != null && NORDIC_CERTIFIED.has(String(v))); }
   function storefrontItem() {
     return item => Boolean(item && item.image && certified(item));
@@ -383,6 +384,68 @@
         out.push(item);
       });
     });
+    return groupPrintifySizes(out);
+  }
+
+  /* 2026-12-09 (Willy): one card per Printify garment. Printify rows are one per size (same printifyProductId, own
+     printifyVariantId + signed quote). They are shown as ONE grid card; printify-sizes.js lets the customer choose
+     size (and colour, if the same product has several) and puts the chosen size row itself in the cart, so checkout
+     still sends that size's own variant and quote. The card has no quote of its own and can never be checked out. */
+  const PFY_CARD_BASE = 6000000000000000;
+  function pfyCardId(pid) { let h = 2166136261; const t = String(pid); for (let i = 0; i < t.length; i++) { h ^= t.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; } return PFY_CARD_BASE + h; }
+  function pfySplit(name) {
+    const noSize = String(name || "").replace(/\s+·\s+[^·]+$/, "");
+    const at = noSize.lastIndexOf(" – ");
+    return at > 0 ? { base: noSize.slice(0, at), color: noSize.slice(at + 3), noSize } : { base: noSize, color: "", noSize };
+  }
+  window.nordicPrintifyGroups = {};
+  function groupPrintifySizes(list) {
+    const byPid = new Map();
+    list.forEach(item => {
+      if (item && item.provider === "printify" && item.printifyProductId && item.size) {
+        if (!byPid.has(item.printifyProductId)) byPid.set(item.printifyProductId, []);
+        byPid.get(item.printifyProductId).push(item);
+      }
+    });
+    const groups = {};
+    const cardFor = new Map();
+    byPid.forEach((rows, pid) => {
+      if (rows.length < 2) return;
+      rows.forEach(r => { r.pfsColor = pfySplit(r.name).color; });
+      const colors = [];
+      rows.forEach(r => { if (!colors.includes(r.pfsColor)) colors.push(r.pfsColor); });
+      const first = rows[0];
+      const parts = pfySplit(first.name);
+      const id = pfyCardId(pid);
+      const card = { ...first, id, name: colors.length > 1 ? parts.base : parts.noSize, quote: "", externalId: "pfy-card:" + pid, sku: "", size: "", pfyCard: true };
+      groups[String(id)] = { id, pid, name: card.name, image: first.image, colors, rows };
+      cardFor.set(pid, card);
+    });
+    window.nordicPrintifyGroups = groups;
+    if (!cardFor.size) return list;
+    const out = [];
+    const placed = new Set();
+    list.forEach(item => {
+      const card = item && item.provider === "printify" && item.size ? cardFor.get(item.printifyProductId) : null;
+      if (!card) { out.push(item); return; }
+      if (placed.has(card.id)) return;
+      placed.add(card.id);
+      out.push(card);
+    });
+    /* add(cardId) from any other code path opens the size chooser instead of adding the card. */
+    try {
+      if (typeof add === "function" && !add.pfyWrapped) {
+        const nativeAdd = add;
+        const wrapped = function (id) {
+          if (window.nordicPrintifyGroups[String(id)] && typeof window.nordicOpenSizePicker === "function") return window.nordicOpenSizePicker(id, { mode: "add" });
+          if (window.nordicPrintifyGroups[String(id)]) return; /* never put the card itself in the cart */
+          return nativeAdd.apply(this, arguments);
+        };
+        wrapped.pfyWrapped = true;
+        window.nordicPrintifyNativeAdd = nativeAdd;
+        window.add = wrapped;
+      }
+    } catch (_) {}
     return out;
   }
 
